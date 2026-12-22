@@ -39,7 +39,7 @@ below:
 
 - Gateways 
 
-## Additional Information**
+## Additional Information
 
 Read more about CCDI Federation API in
 the [documentation](https://cbiit.github.io/ccdi-federation-api/).
