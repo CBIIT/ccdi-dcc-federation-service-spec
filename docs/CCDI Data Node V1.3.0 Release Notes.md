@@ -9,7 +9,7 @@ Resource
 This change supports the CCDI V1.0 Data model and aligns with the
 existing Data Federation API Specification (V1.3.0).  The release
 includes updates to existing studies and a new study (phs004306),
-bringing the total to 50 available studies in the API.
+bringing the total to 51 available studies in the API.
 
 Other technical changes include additional unharmonized values that
 align with the DCC model, implementation of gateways to support external
